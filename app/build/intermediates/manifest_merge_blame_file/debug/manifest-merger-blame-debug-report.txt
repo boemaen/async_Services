@@ -1,0 +1,126 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="broadcast.Services"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:7:5-44
+8        android:minSdkVersion="10"
+8-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:7:15-41
+9        android:targetSdkVersion="10" />
+9-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:7:5-44
+10
+11    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+11-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:8:5-81
+11-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:8:22-78
+12    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+12-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:9:5-75
+12-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:9:22-72
+13    <uses-permission android:name="android.permission.CALL_PHONE" />
+13-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:10:5-69
+13-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:10:22-66
+14    <uses-permission android:name="android.permission.PROCESS_OUTGOING_CALLS" />
+14-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:11:5-81
+14-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:11:22-78
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:12:5-67
+15-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:12:22-64
+16    <uses-permission android:name="android.permission.PERSISTENT_ACTIVITY" />
+16-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:13:5-78
+16-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:13:22-75
+17    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+17-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:14:5-79
+17-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:14:22-76
+18
+19    <application
+19-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:17:5-51:19
+20        android:debuggable="true"
+21        android:persistent="true"
+21-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:18:9-34
+22        android:testOnly="true" >
+23        <activity
+23-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:19:9-28:20
+24            android:name="broadcast.Services.Async_ServicesActivity"
+24-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:20:13-50
+25            android:theme="@android:style/Theme.NoDisplay" >
+25-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:21:13-59
+26            <intent-filter>
+26-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:22:13-25:29
+27                <action android:name="android.intent.action.MAIN" />
+27-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:23:17-69
+27-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:23:25-66
+28
+29                <category android:name="android.intent.category.LAUNCHER" />
+29-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:24:17-77
+29-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:24:27-74
+30            </intent-filter>
+31
+32            <meta-data
+32-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:26:13-27:60
+33                android:name="android.content.APP_RESTRICTIONS"
+33-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:26:24-71
+34                android:resource="@xml/app_restrictions" />
+34-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:27:17-57
+35        </activity>
+36
+37        <receiver
+37-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:29:9-38:14
+38            android:name="broadcast.Services.StatusReceiverService"
+38-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:29:42-78
+39            android:enabled="true" >
+39-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:29:19-41
+40            <intent-filter>
+40-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:30:4-37:20
+41                <action android:name="android.intent.action.BOOT_COMPLETED" />
+41-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:31:5-67
+41-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:31:13-64
+42                <action android:name="android.intent.action.USER_PRESENT" />
+42-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:32:5-65
+42-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:32:13-62
+43                <action android:name="android.intent.action.ACTION_SCREEN_OFF" />
+43-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:33:17-82
+43-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:33:25-79
+44                <action android:name="android.intent.action.NEW_OUTGOING_CALL" />
+44-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:34:5-70
+44-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:34:13-67
+45                <action android:name="android.intent.action.PHONE_STATE" />
+45-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:35:17-76
+45-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:35:25-73
+46                <action android:name="android.intent.action.HOME" />
+46-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:36:5-57
+46-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:36:13-54
+47            </intent-filter>
+48        </receiver>
+49
+50        <service
+50-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:39:3-43:13
+51            android:name="broadcast.Services.user_PresentService"
+51-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:39:35-69
+52            android:enabled="true" >
+52-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:39:12-34
+53            <intent-filter>
+53-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:40:4-42:20
+54                <action android:name="broadcast.Services.user_PresentService" />
+54-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:41:5-69
+54-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:41:13-66
+55            </intent-filter>
+56        </service>
+57        <service
+57-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:44:9-50:19
+58            android:name="broadcast.Services.user_AccessibilityService"
+58-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:45:13-53
+59            android:enabled="true"
+59-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:44:18-40
+60            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+60-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:46:13-79
+61            <intent-filter>
+61-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:47:13-49:29
+62                <action android:name="android.accessibilityservice.AccessibilityService" />
+62-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:48:17-92
+62-->C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:48:25-89
+63            </intent-filter>
+64        </service>
+65    </application>
+66
+67</manifest>

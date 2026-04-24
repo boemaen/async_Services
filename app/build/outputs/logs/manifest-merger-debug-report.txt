@@ -1,0 +1,149 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:2:1-52:12
+	package
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:3:5-33
+		INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml
+	android:versionName
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:5:5-30
+		INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:2:11-69
+	android:versionCode
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:4:5-28
+		INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml
+uses-sdk
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:7:5-44
+INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:7:5-44
+INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:7:5-44
+INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:7:5-44
+INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:7:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:7:5-44
+		INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:7:15-41
+		INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:8:5-81
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:8:22-78
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:9:5-75
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:9:22-72
+uses-permission#android.permission.CALL_PHONE
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:10:5-69
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:10:22-66
+uses-permission#android.permission.PROCESS_OUTGOING_CALLS
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:11:5-81
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:11:22-78
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:12:5-67
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:12:22-64
+uses-permission#android.permission.PERSISTENT_ACTIVITY
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:13:5-78
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:13:22-75
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:14:5-79
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:14:22-76
+application
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:17:5-51:19
+	android:persistent
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:18:9-34
+activity#broadcast.Services.Async_ServicesActivity
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:19:9-28:20
+	android:theme
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:21:13-59
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:20:13-50
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:22:13-25:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:23:17-69
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:23:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:24:17-77
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:24:27-74
+meta-data#android.content.APP_RESTRICTIONS
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:26:13-27:60
+	android:resource
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:27:17-57
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:26:24-71
+receiver#broadcast.Services.StatusReceiverService
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:29:9-38:14
+	android:enabled
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:29:19-41
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:29:42-78
+intent-filter#action:name:android.intent.action.ACTION_SCREEN_OFF+action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.HOME+action:name:android.intent.action.NEW_OUTGOING_CALL+action:name:android.intent.action.PHONE_STATE+action:name:android.intent.action.USER_PRESENT
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:30:4-37:20
+action#android.intent.action.BOOT_COMPLETED
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:31:5-67
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:31:13-64
+action#android.intent.action.USER_PRESENT
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:32:5-65
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:32:13-62
+action#android.intent.action.ACTION_SCREEN_OFF
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:33:17-82
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:33:25-79
+action#android.intent.action.NEW_OUTGOING_CALL
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:34:5-70
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:34:13-67
+action#android.intent.action.PHONE_STATE
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:35:17-76
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:35:25-73
+action#android.intent.action.HOME
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:36:5-57
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:36:13-54
+service#broadcast.Services.user_PresentService
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:39:3-43:13
+	android:enabled
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:39:12-34
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:39:35-69
+intent-filter#action:name:broadcast.Services.user_PresentService
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:40:4-42:20
+action#broadcast.Services.user_PresentService
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:41:5-69
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:41:13-66
+service#broadcast.Services.user_AccessibilityService
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:44:9-50:19
+	android:enabled
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:44:18-40
+	android:permission
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:46:13-79
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:45:13-53
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:47:13-49:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:48:17-92
+	android:name
+		ADDED from C:\Users\boema\StudioProjects\async_Services\app\src\main\AndroidManifest.xml:48:25-89

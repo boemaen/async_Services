@@ -1,0 +1,8 @@
+broadcast.Services.app-pngs-0 C:\Users\boema\StudioProjects\async_Services\app\build\generated\res\pngs\debug
+broadcast.Services.app-resValues-1 C:\Users\boema\StudioProjects\async_Services\app\build\generated\res\resValues\debug
+broadcast.Services.app-rs-2 C:\Users\boema\StudioProjects\async_Services\app\build\generated\res\rs\debug
+broadcast.Services.app-mergeDebugResources-3 C:\Users\boema\StudioProjects\async_Services\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+broadcast.Services.app-mergeDebugResources-4 C:\Users\boema\StudioProjects\async_Services\app\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+broadcast.Services.app-merged_res-5 C:\Users\boema\StudioProjects\async_Services\app\build\intermediates\merged_res\debug
+broadcast.Services.app-debug-6 C:\Users\boema\StudioProjects\async_Services\app\src\debug\res
+broadcast.Services.app-main-7 C:\Users\boema\StudioProjects\async_Services\app\src\main\res

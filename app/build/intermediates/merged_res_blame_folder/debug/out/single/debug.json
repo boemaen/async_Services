@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "C:\\Users\\boema\\.gradle\\daemon\\7.5\\broadcast.Services.app-merged_res-5:\\drawable-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\boema\\.gradle\\daemon\\7.5\\broadcast.Services.app-main-7:\\drawable-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "broadcast.Services.app-merged_res-5:/xml_app_restrictions.xml.flat",
+        "source": "broadcast.Services.app-main-7:/xml/app_restrictions.xml"
+    },
+    {
+        "merged": "C:\\Users\\boema\\.gradle\\daemon\\7.5\\broadcast.Services.app-merged_res-5:\\drawable-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\boema\\.gradle\\daemon\\7.5\\broadcast.Services.app-main-7:\\drawable-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\boema\\.gradle\\daemon\\7.5\\broadcast.Services.app-merged_res-5:\\layout_main.xml.flat",
+        "source": "C:\\Users\\boema\\.gradle\\daemon\\7.5\\broadcast.Services.app-main-7:\\layout\\main.xml"
+    },
+    {
+        "merged": "C:\\Users\\boema\\.gradle\\daemon\\7.5\\broadcast.Services.app-merged_res-5:\\drawable-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\boema\\.gradle\\daemon\\7.5\\broadcast.Services.app-main-7:\\drawable-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\boema\\.gradle\\daemon\\7.5\\broadcast.Services.app-merged_res-5:\\drawable-ldpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\boema\\.gradle\\daemon\\7.5\\broadcast.Services.app-main-7:\\drawable-ldpi\\ic_launcher.png"
+    }
+]

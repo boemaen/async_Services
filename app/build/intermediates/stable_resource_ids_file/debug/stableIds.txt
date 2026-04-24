@@ -1,0 +1,5 @@
+broadcast.Services:xml/app_restrictions = 0x7f040000
+broadcast.Services:layout/main = 0x7f020000
+broadcast.Services:string/hello = 0x7f030001
+broadcast.Services:string/app_name = 0x7f030000
+broadcast.Services:drawable/ic_launcher = 0x7f010000
